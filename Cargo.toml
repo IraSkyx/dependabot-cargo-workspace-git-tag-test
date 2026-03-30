@@ -1,0 +1,6 @@
+[workspace]
+members = ["member"]
+resolver = "2"
+
+[workspace.dependencies]
+utf8-ranges = { git = "https://github.com/BurntSushi/utf8-ranges", tag = "0.1.3" }
